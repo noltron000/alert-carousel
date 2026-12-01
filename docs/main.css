@@ -4,7 +4,7 @@
 	background-color: #133b5e;
 	background-image:
 		linear-gradient(to top, #133b5e 0%, transparent 25%, transparent 75%, #133b5e 100%),
-		url('jpg/Gradient-Wallpapers.jpg');
+		url('assets/jpg/Gradient-Wallpapers.jpg');
 	background-repeat: no-repeat;
 	background-size: cover;
 	background-position: center;
@@ -169,7 +169,7 @@ span {
 
 .header-button::before {
 	content: '';
-	background-image: url('svg/arrow-right-solid.svg');
+	background-image: url('assets/svg/arrow-right-solid.svg');
 	/*uses font-awesome. Awesome! Here's their license: https://fontawesome.com/license */
 	background-size: 20px auto;
 	background-position: center;
